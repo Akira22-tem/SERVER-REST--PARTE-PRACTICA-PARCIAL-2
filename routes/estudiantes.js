@@ -4,7 +4,7 @@
 const express = require('express');
 const router = express.Router();
 
-// Base de datos simulada (datos reales y coherentes)
+// Base de datos simulada
 const estudiantes = [
   {
     id: 1,
@@ -38,7 +38,7 @@ router.get('/', (req, res) => {
   });
 });
 
-// GET - Obtener estudiante por ID (parámetro en URL)
+// GET - Obtener estudiante por ID
 router.get('/:id', (req, res) => {
   const id = parseInt(req.params.id);
   const estudiante = estudiantes.find((e) => e.id === id);

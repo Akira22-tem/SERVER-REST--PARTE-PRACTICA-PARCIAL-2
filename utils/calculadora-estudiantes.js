@@ -16,8 +16,6 @@ function estaAprobado(promedio) {
   return promedio >= 7.0;
 }
 
-/* istanbul ignore next */
-// Solo exportar si estamos en Node.js (para el servidor)
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
     calcularPromedio,

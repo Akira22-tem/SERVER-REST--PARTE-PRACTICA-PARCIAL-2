@@ -5,14 +5,14 @@ describe('Calculadora de Estudiantes - [TU NOMBRE COMPLETO]', function () {
   // CASO DE PRUEBA 1: Calcular promedio
   describe('calcularPromedio()', function () {
     it('debe calcular correctamente el promedio de calificaciones', function () {
-      // Arrange (Preparar)
+      // Arrange
       const calificaciones = [8.0, 9.0, 7.5, 8.5];
       const promedioEsperado = 8.25;
 
-      // Act (Actuar)
+      // Act
       const resultado = calcularPromedio(calificaciones);
 
-      // Assert (Afirmar)
+      // Assert
       expect(resultado).toBe(promedioEsperado);
     });
 
@@ -38,7 +38,7 @@ describe('Calculadora de Estudiantes - [TU NOMBRE COMPLETO]', function () {
       expect(resultado).toBe(9.5);
     });
 
-    // *** NUEVA PRUEBA PARA CUBRIR EL BRANCH FALTANTE ***
+    //  NUEVA PRUEBA PARA CUBRIR UN BRANCH FALTANTE
     it('debe retornar 0 cuando el parámetro no es un array', function () {
       // Arrange
       const noEsArray = 'texto';
@@ -50,7 +50,7 @@ describe('Calculadora de Estudiantes - [TU NOMBRE COMPLETO]', function () {
       expect(resultado).toBe(0);
     });
 
-    // *** OTRA PRUEBA ADICIONAL ***
+    // PRUEBA ADICIONAL
     it('debe retornar 0 cuando se pasa null', function () {
       // Arrange
       const valorNull = null;
